@@ -1,0 +1,3 @@
+[submodule "3-ng/earth"]
+	path = 3-ng/earth
+	url = https://github.com/TheParthK/earth-ng-ex.git
